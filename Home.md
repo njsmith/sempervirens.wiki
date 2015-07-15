@@ -16,4 +16,8 @@ Other projects that have done similar things
 * GridFTP ([details](http://toolkit.globus.org/toolkit/docs/4.0/Usage_Stats.html) -- notably, *"We are using opt-out rather than opt-in. The reason is that we need this data - it is a requirement for funding."*)
 * PsychoPy ([details](http://www.psychopy.org/usage.php) -- also opt-out; [code](https://github.com/psychopy/psychopy/blob/master/psychopy/web.py) -- lots of interesting work here to try and robustly find a way out of proxied networks)
 
-Here's a project measuring the co-usage of different projects on the TACC supercomputer: http://scisoft-net-map.isri.cmu.edu:7777/about
+Here's a project measuring the co-usage of different projects on the TACC supercomputer:
+* https://www.tacc.utexas.edu/research-development/tacc-projects/xalt
+* https://github.com/Fahey-McLay/xalt
+* Discussion of design decisions around storing user data: https://github.com/Fahey-McLay/xalt/blob/master/doc/XALTDesignandInstallationManual-0.5.pdf
+* Data browsing tool: http://scisoft-net-map.isri.cmu.edu:7777
