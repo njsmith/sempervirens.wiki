@@ -1,6 +1,6 @@
 Some useful links:
 
-There are some reference documents in the `docs/` directory in the source tree.
+There are some reference documents in the [`docs/`](https://github.com/njsmith/sempervirens/tree/master/docs) directory in the source tree.
 
 The etherpad from SciPy 2015 sprint: https://etherpad.mozilla.org/semper-sprint
 
