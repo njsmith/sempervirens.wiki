@@ -11,3 +11,9 @@ Mozilla's telemetry project:
 * https://github.com/jupyter/notebook/pull/81#issuecomment-105131376
 * https://www.mozilla.org/en-US/privacy/principles/
 * https://www.mozilla.org/en-US/privacy/firefox/
+
+Other projects that have done similar things
+* GridFTP ((details)[http://toolkit.globus.org/toolkit/docs/4.0/Usage_Stats.html] -- notably, *"We are using opt-out rather than opt-in. The reason is that we need this data - it is a requirement for funding."*)
+* PsychoPy ((details)[http://www.psychopy.org/usage.php] -- also opt-out)
+
+Here's a project measuring the co-usage of different projects on the TACC supercomputer: http://scisoft-net-map.isri.cmu.edu:7777/about
