@@ -13,7 +13,7 @@ Mozilla's telemetry project:
 * https://www.mozilla.org/en-US/privacy/firefox/
 
 Other projects that have done similar things:
-* The Condor distributed batch system used several approaches, and they [wrote a paper about what worked](http://www3.nd.edu/~dthain/papers/measure-ccpe.pdf) ("People that do not use the Condor software are much more likely to object to its data collection features", i.e., people seem to find data collection scarier in theory than in practice... lots of good stuff in here actually, worth reading)
+* The Condor distributed batch system used several approaches, and they [wrote a paper about what worked](http://www3.nd.edu/~dthain/papers/measure-ccpe.pdf). There are lots of interesting tidbits in here, very much worth reading. E.g.: *"People that do not use the Condor software are much more likely to object to its data collection features"*, i.e., people seem to find data collection scarier in theory than in practice...
 * GridFTP ([details](http://toolkit.globus.org/toolkit/docs/4.0/Usage_Stats.html) -- notably, *"We are using opt-out rather than opt-in. The reason is that we need this data - it is a requirement for funding."*)
 * PsychoPy ([details](http://www.psychopy.org/usage.php) -- also opt-out; [code](https://github.com/psychopy/psychopy/blob/master/psychopy/web.py) -- lots of interesting work here to try and robustly find a way out of proxied networks)
 
