@@ -22,3 +22,5 @@ Here's a project measuring the co-usage of different projects on the TACC superc
 * https://github.com/Fahey-McLay/xalt
 * Discussion of design decisions around storing user data: https://github.com/Fahey-McLay/xalt/blob/master/doc/XALTDesignandInstallationManual-0.5.pdf
 * Data browsing tool: http://scisoft-net-map.isri.cmu.edu:7777
+
+Probably not useful to us, but interesting: https://www.chromium.org/developers/design-documents/rappor
