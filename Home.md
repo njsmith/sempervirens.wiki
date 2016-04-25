@@ -24,3 +24,5 @@ Here's a project measuring the co-usage of different projects on the TACC superc
 * Data browsing tool: http://scisoft-net-map.isri.cmu.edu:7777
 
 Probably not useful to us, but interesting: https://www.chromium.org/developers/design-documents/rappor
+
+More food for thought. Alex Gaynor's thoughts on [Telemetry for Open Source](https://alexgaynor.net/2015/sep/03/telemetry-for-open-source/)
