@@ -26,3 +26,5 @@ Here's a project measuring the co-usage of different projects on the TACC superc
 Probably not useful to us, but interesting: https://www.chromium.org/developers/design-documents/rappor
 
 More food for thought. Alex Gaynor's thoughts on [Telemetry for Open Source](https://alexgaynor.net/2015/sep/03/telemetry-for-open-source/)
+
+A whole book on how to responsible handle data, aimed at people doing development work, but, uh, they mean something different by it. (NGOs and such who are working on economic development projects in marginalized communities): [Responsible Data Handbook](https://responsibledata.io/resources/handbook/). So lots of different issues, but there's a lot of thoughtful ideas here that might be useful nonetheless.
